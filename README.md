@@ -13,14 +13,15 @@ format or visual editor in this package.
 
 ## Install
 
-Install from the root of the [source repository](https://github.com/franceeeeeeh/lume_core) with repository access. This candidate is pending publication. Report problems in the [issue tracker](https://github.com/franceeeeeeh/lume_core/issues).
+Lume Core is available on [PyPI](https://pypi.org/project/lume-core/). Use a fresh virtual environment with Python 3.11 or newer. The distribution name is `lume-core` and the Python import is `lume_core`.
 
-Use a fresh virtual environment with Python 3.11 or newer. The distribution
-name is `lume-core`. The Python import is `lume_core`.
+Install the current release candidate:
 
 ```bash
-python -m pip install .
+python -m pip install lume-core==0.5.0rc1
 ```
+
+To install from a checkout of the [source repository](https://github.com/franceeeeeeh/lume_core), run `python -m pip install .` from the repository root. Report problems in the [issue tracker](https://github.com/franceeeeeeh/lume_core/issues).
 
 The package installs pygame-ce and ModernGL. Avoid installing classic pygame
 in the same environment because both pygame distributions provide the
