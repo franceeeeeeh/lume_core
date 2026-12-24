@@ -1,0 +1,4 @@
+include README.md CHANGELOG.md LICENSE NOTICE THIRD_PARTY_NOTICES.md
+include examples/first_scene.py docs/API.md
+include tests/test_core.py tests/test_layers.py
+global-exclude *.py[cod] .DS_Store
